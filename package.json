@@ -1,0 +1,35 @@
+{
+    "name": "@anu-june/confluence-mcp-server",
+    "version": "1.0.0",
+    "description": "MCP Server for Atlassian Confluence Cloud integration",
+    "main": "src/index.js",
+    "type": "module",
+    "bin": {
+        "confluence-mcp-server": "./src/index.js"
+    },
+    "scripts": {
+        "start": "node src/index.js",
+        "test": "echo \"No tests yet\" && exit 0"
+    },
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "confluence",
+        "atlassian",
+        "ai",
+        "llm"
+    ],
+    "author": "anu-june",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/anu-june/confluence-mcp-server.git"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.0.0",
+        "marked": "^14.0.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
